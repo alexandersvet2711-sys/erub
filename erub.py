@@ -10,7 +10,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 # ==================== КОНФИГ ====================
 BOT_TOKEN = os.environ.get("TELEGRAM_TOKEN")  # ← ТОКЕН БЕРЁТСЯ ИЗ ПЕРЕМЕННОЙ
 GROUP_CHAT_ID = -1004457031723
-WEB_APP_URL = "https://d3987616-hue.github.io/erub-miniapp/"
+WEB_APP_URL = "https://alexandersvet2711-sys.github.io/erub/"
 # ===============================================
 
 logging.basicConfig(level=logging.INFO)
