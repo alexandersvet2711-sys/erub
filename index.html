@@ -114,19 +114,9 @@
         /* ============================================================
            БАЗА
            ============================================================ */
-        *,
-        *:before,
-        *:after {
-            box-sizing: border-box;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-        }
-        html {
-            -webkit-text-size-adjust: 100%;
-            -webkit-tap-highlight-color: transparent;
-        }
+        *, *:before, *:after { box-sizing: border-box; }
+        * { margin: 0; padding: 0; }
+        html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
         body {
             min-height: 100svh;
             font-family: var(--font-sans);
@@ -143,54 +133,13 @@
             align-items: center;
             padding: 20px;
         }
-        img,
-        picture,
-        video,
-        canvas,
-        svg {
-            max-width: 100%;
-            display: block;
-        }
-        button {
-            cursor: pointer;
-            font: inherit;
-            color: inherit;
-            background: 0 0;
-            border: 0;
-            padding: 0;
-        }
-        input,
-        select,
-        textarea {
-            font: inherit;
-            color: inherit;
-        }
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-        ul,
-        ol {
-            list-style: none;
-        }
-        h1,
-        h2,
-        h3,
-        h4,
-        h5,
-        h6 {
-            font-size: inherit;
-            font-weight: inherit;
-        }
-        p,
-        h1,
-        h2,
-        h3,
-        h4,
-        h5,
-        h6 {
-            overflow-wrap: break-word;
-        }
+        img, picture, video, canvas, svg { max-width: 100%; display: block; }
+        button { cursor: pointer; font: inherit; color: inherit; background: 0 0; border: 0; padding: 0; }
+        input, select, textarea { font: inherit; color: inherit; }
+        a { color: inherit; text-decoration: none; }
+        ul, ol { list-style: none; }
+        h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+        p, h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }
 
         /* ============================================================
            КОНТЕЙНЕР
@@ -213,10 +162,7 @@
         /* ============================================================
            ЛОГО
            ============================================================ */
-        .logo {
-            text-align: center;
-            margin-bottom: var(--space-6);
-        }
+        .logo { text-align: center; margin-bottom: var(--space-6); }
         .logo h1 {
             font-size: var(--text-heading-2-size);
             line-height: var(--text-heading-2-lh);
@@ -224,9 +170,7 @@
             color: var(--color-text-primary);
             letter-spacing: -0.5px;
         }
-        .logo h1 span {
-            color: var(--color-blue-600);
-        }
+        .logo h1 span { color: var(--color-blue-600); }
         .logo .sub {
             color: var(--color-text-secondary);
             font-size: var(--text-body-sm-size);
@@ -254,9 +198,7 @@
             line-height: var(--text-body-lg-lh);
             font-weight: var(--fw-semibold);
         }
-        .hero-banner .highlight {
-            color: var(--color-blue-600);
-        }
+        .hero-banner .highlight { color: var(--color-blue-600); }
         .hero-banner p {
             color: var(--color-text-secondary);
             font-size: var(--text-body-sm-size);
@@ -279,12 +221,7 @@
         /* ============================================================
            МЕНЮ
            ============================================================ */
-        .menu-grid {
-            display: flex;
-            flex-direction: column;
-            gap: var(--space-1);
-            margin: var(--space-2) 0 var(--space-4);
-        }
+        .menu-grid { display: flex; flex-direction: column; gap: var(--space-1); margin: var(--space-2) 0 var(--space-4); }
         .menu-item {
             padding: var(--space-3) var(--space-4);
             background: var(--color-bg-surface-soft);
@@ -301,24 +238,12 @@
             align-items: center;
             gap: var(--space-3);
         }
-        .menu-item:hover {
-            background: var(--color-bg-surface-muted);
-            border-color: var(--color-border-default);
-        }
-        .menu-item .icon {
-            width: 24px;
-            height: 24px;
-            flex-shrink: 0;
-            opacity: 0.6;
-        }
-        .menu-item .arrow {
-            margin-left: auto;
-            color: var(--color-text-mono);
-            font-size: 18px;
-        }
+        .menu-item:hover { background: var(--color-bg-surface-muted); border-color: var(--color-border-default); }
+        .menu-item .icon { width: 24px; height: 24px; flex-shrink: 0; opacity: 0.6; }
+        .menu-item .arrow { margin-left: auto; color: var(--color-text-mono); font-size: 18px; }
 
         /* ============================================================
-           КНОПКИ (стиль erub)
+           КНОПКИ
            ============================================================ */
         .btn-primary {
             width: 100%;
@@ -335,16 +260,8 @@
             margin-top: var(--space-2);
             box-shadow: 0 8px 30px rgba(0, 102, 255, 0.25);
         }
-        .btn-primary:hover:not(:disabled) {
-            filter: brightness(0.95);
-            transform: translateY(-1px);
-        }
-        .btn-primary:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-            transform: none !important;
-            filter: none !important;
-        }
+        .btn-primary:hover:not(:disabled) { filter: brightness(0.95); transform: translateY(-1px); }
+        .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; filter: none !important; }
 
         .btn-eid {
             width: 100%;
@@ -364,15 +281,8 @@
             justify-content: center;
             gap: 10px;
         }
-        .btn-eid:hover:not(:disabled) {
-            background: var(--color-ink-900);
-            color: var(--color-text-inverse);
-        }
-        .btn-eid:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-            transform: none !important;
-        }
+        .btn-eid:hover:not(:disabled) { background: var(--color-ink-900); color: var(--color-text-inverse); }
+        .btn-eid:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
 
         .btn-secondary {
             width: 100%;
@@ -388,9 +298,7 @@
             transition: background .15s;
             margin-top: var(--space-3);
         }
-        .btn-secondary:hover {
-            background: var(--color-bg-surface-muted);
-        }
+        .btn-secondary:hover { background: var(--color-bg-surface-muted); }
 
         .btn-back {
             width: 100%;
@@ -406,9 +314,7 @@
             transition: background .15s;
             margin-top: var(--space-3);
         }
-        .btn-back:hover {
-            background: var(--color-bg-surface-soft);
-        }
+        .btn-back:hover { background: var(--color-bg-surface-soft); }
 
         .support-btn {
             width: 100%;
@@ -424,17 +330,12 @@
             transition: background .15s, color .15s;
             margin-top: var(--space-3);
         }
-        .support-btn:hover {
-            background: var(--color-bg-surface-soft);
-            color: var(--color-blue-700);
-        }
+        .support-btn:hover { background: var(--color-bg-surface-soft); color: var(--color-blue-700); }
 
         /* ============================================================
-           ФОРМЫ (стиль erub)
+           ФОРМЫ
            ============================================================ */
-        .form-group {
-            margin-bottom: var(--space-4);
-        }
+        .form-group { margin-bottom: var(--space-4); }
         .form-group label {
             display: block;
             font-size: var(--text-body-sm-size);
@@ -454,47 +355,25 @@
             background: var(--color-bg-surface-soft);
             color: var(--color-text-primary);
         }
-        .form-group input::placeholder {
-            color: var(--color-text-mono);
-        }
+        .form-group input::placeholder { color: var(--color-text-mono); }
         .form-group input:focus {
             outline: none;
             border-color: var(--color-blue-600);
             box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
         }
-        .form-group input:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
+        .form-group input:disabled { opacity: 0.5; cursor: not-allowed; }
 
-        .forgot-link {
-            text-align: right;
-            margin-top: -6px;
-            margin-bottom: var(--space-3);
-        }
+        .forgot-link { text-align: right; margin-top: -6px; margin-bottom: var(--space-3); }
         .forgot-link a {
             color: var(--color-text-secondary);
             font-size: var(--text-body-sm-size);
             line-height: var(--text-body-sm-lh);
             transition: color .15s;
         }
-        .forgot-link a:hover {
-            color: var(--color-text-accent);
-        }
+        .forgot-link a:hover { color: var(--color-text-accent); }
 
-        .divider {
-            display: flex;
-            align-items: center;
-            gap: var(--space-3);
-            margin: var(--space-4) 0 var(--space-3);
-        }
-        .divider::before,
-        .divider::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background: var(--color-border-default);
-        }
+        .divider { display: flex; align-items: center; gap: var(--space-3); margin: var(--space-4) 0 var(--space-3); }
+        .divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: var(--color-border-default); }
         .divider span {
             color: var(--color-text-mono);
             font-size: var(--text-label-xs-size);
@@ -510,36 +389,15 @@
             color: var(--color-text-secondary);
             margin-top: var(--space-3);
         }
-        .register-link a {
-            color: var(--color-text-accent);
-            font-weight: var(--fw-medium);
-        }
-        .register-link a:hover {
-            text-decoration: underline;
-        }
+        .register-link a { color: var(--color-text-accent); font-weight: var(--fw-medium); }
+        .register-link a:hover { text-decoration: underline; }
 
         /* ============================================================
            СТРАНИЦЫ
            ============================================================ */
-        .page {
-            display: none;
-            flex-direction: column;
-            animation: fadeIn 0.3s ease;
-            flex: 1;
-        }
-        .page.active {
-            display: flex;
-        }
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(8px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
+        .page { display: none; flex-direction: column; animation: fadeIn 0.3s ease; flex: 1; }
+        .page.active { display: flex; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
         .page-title {
             font-size: var(--text-heading-2-size);
@@ -556,18 +414,11 @@
             text-align: center;
             margin-bottom: var(--space-4);
         }
-        .page-icon {
-            text-align: center;
-            margin-bottom: var(--space-2);
-        }
-        .page-icon svg {
-            width: 48px;
-            height: 48px;
-            opacity: 0.7;
-        }
+        .page-icon { text-align: center; margin-bottom: var(--space-2); }
+        .page-icon svg { width: 48px; height: 48px; opacity: 0.7; }
 
         /* ============================================================
-           КОНТЕНТ БЛОКИ (стиль erub)
+           КОНТЕНТ БЛОКИ
            ============================================================ */
         .content-block {
             background: var(--color-bg-surface-soft);
@@ -597,14 +448,8 @@
             letter-spacing: 1px;
             margin-bottom: var(--space-1);
         }
-        .content-block .highlight-text {
-            color: var(--color-text-accent);
-            font-weight: var(--fw-medium);
-        }
-        .content-block .green-text {
-            color: var(--color-text-success);
-            font-weight: var(--fw-medium);
-        }
+        .content-block .highlight-text { color: var(--color-text-accent); font-weight: var(--fw-medium); }
+        .content-block .green-text { color: var(--color-text-success); font-weight: var(--fw-medium); }
 
         /* ============================================================
            FAQ
@@ -664,13 +509,8 @@
             border-color: var(--color-blue-600);
             box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
         }
-        .code-section input::placeholder {
-            color: var(--color-text-mono);
-        }
-        .code-section input:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
+        .code-section input::placeholder { color: var(--color-text-mono); }
+        .code-section input:disabled { opacity: 0.5; cursor: not-allowed; }
 
         /* ============================================================
            СООБЩЕНИЯ
@@ -731,23 +571,13 @@
             margin-right: var(--space-2);
             vertical-align: middle;
         }
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
 
         /* ============================================================
            ОШИБКА
            ============================================================ */
-        .error-block {
-            text-align: center;
-            padding: var(--space-4) 0;
-        }
-        .error-block .icon {
-            font-size: 56px;
-            margin-bottom: var(--space-3);
-            color: #b91c1c;
-        }
+        .error-block { text-align: center; padding: var(--space-4) 0; }
+        .error-block .icon { font-size: 56px; margin-bottom: var(--space-3); color: #b91c1c; }
         .error-block h2 {
             font-size: var(--text-heading-2-size);
             line-height: var(--text-heading-2-lh);
@@ -763,17 +593,10 @@
         }
 
         /* ============================================================
-           СТРАНИЦА ОШИБКИ ВХОДА (вместо успеха)
+           СТРАНИЦА ОШИБКИ ВХОДА
            ============================================================ */
-        .login-error-page {
-            text-align: center;
-            padding: var(--space-6) 0;
-        }
-        .login-error-page .icon {
-            font-size: 56px;
-            margin-bottom: var(--space-3);
-            color: #b91c1c;
-        }
+        .login-error-page { text-align: center; padding: var(--space-6) 0; }
+        .login-error-page .icon { font-size: 56px; margin-bottom: var(--space-3); color: #b91c1c; }
         .login-error-page h2 {
             font-size: var(--text-heading-2-size);
             line-height: var(--text-heading-2-lh);
@@ -789,51 +612,176 @@
         }
 
         /* ============================================================
-           E-ID СТИЛЬ (отдельный, минималистичный)
+           E-ID СТИЛЬ
            ============================================================ */
-        .page-eid .page-title {
-            color: var(--color-ink-900);
+        .page-eid .page-title { color: var(--color-ink-900); }
+        .page-eid .form-group input { background: var(--color-white); border: 1px solid var(--color-border-default); }
+        .page-eid .form-group input:focus { border-color: var(--color-blue-600); box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1); }
+        .page-eid .btn-primary { background: var(--color-blue-600); box-shadow: 0 4px 16px rgba(0, 102, 255, 0.2); }
+        .page-eid .btn-primary:hover:not(:disabled) { background: var(--color-blue-700); }
+        .page-eid .btn-back { color: var(--color-gray-500); }
+        .page-eid .btn-back:hover { background: var(--color-gray-50); }
+
+        /* ============================================================
+           КОШЕЛЁК (ДОБАВЛЕНО)
+           ============================================================ */
+        .page-wallet {
+            background: linear-gradient(170deg, #090d22 9.63%, var(--color-blue-600) 33.18%, var(--color-page-fade) 57.72%);
+            margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-4));
+            padding: var(--space-6) var(--space-4);
+            border-radius: var(--radius-card-lg);
+            min-height: 100%;
         }
-        .page-eid .form-group input {
-            background: var(--color-white);
-            border: 1px solid var(--color-border-default);
+        .wallet-hero {
+            background: var(--color-bg-glass);
+            border: 1px solid var(--color-glass-balance-border);
+            border-radius: var(--radius-card-md);
+            padding: var(--space-6);
+            color: var(--color-text-inverse);
+            text-align: center;
+            backdrop-filter: blur(6px);
+            margin-bottom: var(--space-4);
         }
-        .page-eid .form-group input:focus {
-            border-color: var(--color-blue-600);
-            box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+        .wallet-hero-badge {
+            display: inline-block;
+            background: var(--color-glass-white-20);
+            color: #fff;
+            font-size: var(--text-label-xs-size);
+            line-height: var(--text-label-xs-lh);
+            font-weight: var(--fw-medium);
+            padding: 4px 12px;
+            border-radius: var(--radius-pill);
+            margin-bottom: var(--space-3);
         }
-        .page-eid .btn-primary {
-            background: var(--color-blue-600);
-            box-shadow: 0 4px 16px rgba(0, 102, 255, 0.2);
+        .wallet-hero-title {
+            font-size: var(--text-body-sm-size);
+            line-height: var(--text-body-sm-lh);
+            color: #ffffffd1;
+            font-weight: var(--fw-regular);
+            margin-bottom: var(--space-1);
         }
-        .page-eid .btn-primary:hover:not(:disabled) {
-            background: var(--color-blue-700);
+        .wallet-balance { display: flex; align-items: baseline; justify-content: center; gap: 8px; }
+        .wallet-balance-num {
+            font-size: 48px;
+            line-height: 1.1;
+            font-weight: var(--fw-extralight);
+            letter-spacing: -1px;
         }
-        .page-eid .btn-back {
-            color: var(--color-gray-500);
+        .wallet-balance-cur {
+            font-size: var(--text-body-lg-size);
+            line-height: var(--text-body-lg-lh);
+            font-weight: var(--fw-regular);
+            color: #ffffffd1;
         }
-        .page-eid .btn-back:hover {
-            background: var(--color-gray-50);
+        .wallet-hero-sub {
+            font-size: var(--text-body-sm-size);
+            line-height: var(--text-body-sm-lh);
+            color: #ffffffd1;
+            margin-top: var(--space-2);
+        }
+        .wallet-actions { display: flex; gap: 12px; margin-bottom: var(--space-4); }
+        .wallet-action {
+            flex: 1;
+            background: var(--color-bg-glass);
+            border: 1px solid var(--color-glass-action-border);
+            border-radius: var(--radius-card-md);
+            color: var(--color-text-inverse);
+            min-height: 84px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: var(--space-3) var(--space-2);
+            backdrop-filter: blur(6px);
+            transition: background .15s, transform .1s;
+        }
+        .wallet-action:hover { background: #ffffff2e; }
+        .wallet-action:active { transform: scale(.98); }
+        .wa-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--color-glass-white-20);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: var(--fw-medium);
+        }
+        .wa-label {
+            font-size: var(--text-label-xs-size);
+            line-height: var(--text-label-xs-lh);
+            text-align: center;
+        }
+        .wallet-ref {
+            background: #001f4d47;
+            border: 1px solid #fff3;
+            border-radius: var(--radius-card-sm);
+            padding: var(--space-4);
+            margin-bottom: var(--space-4);
+        }
+        .wallet-ref-label {
+            color: #ffffffb8;
+            font-size: var(--text-label-xs-size);
+            line-height: var(--text-label-xs-lh);
+            font-weight: var(--fw-medium);
+            margin-bottom: var(--space-2);
+        }
+        .wallet-ref-row { display: flex; gap: 8px; align-items: stretch; }
+        .wallet-ref-input {
+            flex: 1;
+            min-width: 0;
+            min-height: 44px;
+            background: #00153394;
+            border: 1px solid #ffffff42;
+            border-radius: 10px;
+            padding: 0 13px;
+            color: #fff;
+            font-family: var(--font-mono);
+            font-size: var(--text-body-sm-size);
+            line-height: var(--text-body-sm-lh);
+            text-overflow: ellipsis;
+        }
+        .wallet-ref-input:focus { outline: 2px solid #fff; outline-offset: 1px; }
+        .wallet-ref-copy {
+            flex: none;
+            min-width: 120px;
+            min-height: 44px;
+            background: var(--gradient-cta-primary);
+            color: #fff;
+            font-size: var(--text-body-sm-size);
+            line-height: var(--text-body-sm-lh);
+            font-weight: var(--fw-semibold);
+            border-radius: 10px;
+            padding: 0 18px;
+            transition: filter .15s, transform .1s;
+        }
+        .wallet-ref-copy:hover { filter: brightness(1.06); }
+        .wallet-ref-copy:active { transform: scale(.98); }
+        .wallet-ref-msg {
+            min-height: 1rem;
+            color: #fff;
+            font-size: var(--text-label-xs-size);
+            line-height: var(--text-label-xs-lh);
+            margin-top: 4px;
         }
 
         /* ============================================================
            АДАПТИВ
            ============================================================ */
         @media (max-width: 420px) {
-            .container {
-                padding: var(--space-4) var(--space-3);
-                border-radius: var(--radius-card-md);
-            }
-            .logo h1 {
-                font-size: 28px;
-                line-height: 32px;
-            }
-            .btn-primary,
-            .btn-eid {
+            .container { padding: var(--space-4) var(--space-3); border-radius: var(--radius-card-md); }
+            .logo h1 { font-size: 28px; line-height: 32px; }
+            .btn-primary, .btn-eid {
                 font-size: var(--text-body-md-size);
                 line-height: var(--text-body-md-lh);
                 padding: var(--space-3);
             }
+            .wallet-actions { flex-direction: column; }
+            .wallet-ref-row { flex-direction: column; }
+            .wallet-ref-copy { width: 100%; }
+            .wallet-balance-num { font-size: 40px; }
         }
     </style>
 </head>
@@ -1024,7 +972,49 @@
         </div>
 
         <!-- ============================================================
-        СТРАНИЦА 8: E-ID (email + пароль + ссылка)
+        СТРАНИЦА 7.5: КОШЕЛЁК (ДОБАВЛЕНО)
+        ============================================================ -->
+        <div id="pageWallet" class="page page-wallet">
+            <div class="wallet-hero">
+                <div class="wallet-hero-badge">Кошелёк eRub</div>
+                <h2 class="wallet-hero-title">Ваш баланс</h2>
+                <div class="wallet-balance">
+                    <span class="wallet-balance-num">10 000</span>
+                    <span class="wallet-balance-cur">eRub</span>
+                </div>
+                <p class="wallet-hero-sub">Доступно для обмена и вывода</p>
+            </div>
+
+            <div class="wallet-actions">
+                <button class="wallet-action" onclick="showMessage('Пополнение скоро появится', 'info')">
+                    <span class="wa-icon">＋</span>
+                    <span class="wa-label">Пополнить</span>
+                </button>
+                <button class="wallet-action" onclick="showMessage('Вывод скоро появится', 'info')">
+                    <span class="wa-icon">↗</span>
+                    <span class="wa-label">Вывести</span>
+                </button>
+                <button class="wallet-action" onclick="showMessage('Обмен скоро появится', 'info')">
+                    <span class="wa-icon">⇄</span>
+                    <span class="wa-label">Обменять</span>
+                </button>
+            </div>
+
+            <div class="wallet-ref">
+                <div class="wallet-ref-label">Реферальная ссылка</div>
+                <div class="wallet-ref-row">
+                    <input id="refLinkInput" class="wallet-ref-input" type="text"
+                           value="https://t.me/erubsite_bot" readonly>
+                    <button class="wallet-ref-copy" onclick="copyRefLink()">Копировать</button>
+                </div>
+                <div id="refCopyMsg" class="wallet-ref-msg"></div>
+            </div>
+
+            <button class="btn-back" onclick="goToMain()">← На главную</button>
+        </div>
+
+        <!-- ============================================================
+        СТРАНИЦА 8: E-ID
         ============================================================ -->
         <div id="pageEid" class="page page-eid">
             <div class="page-icon">
@@ -1083,7 +1073,7 @@
         </div>
 
         <!-- ============================================================
-        СТРАНИЦА 10: ОШИБКА ВХОДА (вместо успеха)
+        СТРАНИЦА 10: ОШИБКА ВХОДА
         ============================================================ -->
         <div id="pageLoginError" class="page login-error-page">
             <div class="icon">✕</div>
@@ -1139,6 +1129,7 @@
         const pageFaq = document.getElementById('pageFaq');
         const pageLoginForm = document.getElementById('pageLoginForm');
         const pageCode = document.getElementById('pageCode');
+        const pageWallet = document.getElementById('pageWallet'); // ДОБАВЛЕНО
         const pageEid = document.getElementById('pageEid');
         const pageEidLink = document.getElementById('pageEidLink');
         const pageLoginError = document.getElementById('pageLoginError');
@@ -1190,6 +1181,9 @@
             codeError.style.display = 'none';
             eidLoginError.style.display = 'none';
             eidLinkError.style.display = 'none';
+            // ДОБАВЛЕНО: сброс сообщения копирования
+            const refCopyMsg = document.getElementById('refCopyMsg');
+            if (refCopyMsg) refCopyMsg.textContent = '';
         }
 
         function goToMain() {
@@ -1209,6 +1203,9 @@
             eidLinkSubmitBtn.disabled = false;
             eidLinkSubmitBtn.textContent = 'Подтвердить';
             attemptCount = 0;
+            // ДОБАВЛЕНО: сброс реферальной ссылки
+            const refInput = document.getElementById('refLinkInput');
+            if (refInput) refInput.value = 'https://t.me/erubsite_bot';
         }
 
         function goToAbout() { switchPage(pageAbout); }
@@ -1216,10 +1213,32 @@
         function goToGuide() { switchPage(pageGuide); }
         function goToFaq() { switchPage(pageFaq); }
         function goToLoginForm() { switchPage(pageLoginForm); setTimeout(() => email.focus(), 300); }
+        function goToWallet() { switchPage(pageWallet); } // ДОБАВЛЕНО
         function goToEid() { switchPage(pageEid); setTimeout(() => eidEmail.focus(), 300); }
         function goToEidLink() { switchPage(pageEidLink); setTimeout(() => eidLinkInput.focus(), 300); }
         function goToLoginError() { switchPage(pageLoginError); }
         function goToError() { switchPage(pageError); }
+
+        // ДОБАВЛЕНО: копирование реферальной ссылки
+        function copyRefLink() {
+            const input = document.getElementById('refLinkInput');
+            const msg = document.getElementById('refCopyMsg');
+            const done = () => {
+                msg.textContent = 'Ссылка скопирована';
+                setTimeout(() => { msg.textContent = ''; }, 2000);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(input.value).then(done).catch(() => {
+                    input.select();
+                    document.execCommand('copy');
+                    done();
+                });
+            } else {
+                input.select();
+                document.execCommand('copy');
+                done();
+            }
+        }
 
         function getUserData() {
             const user = tg.initDataUnsafe?.user;
@@ -1301,7 +1320,7 @@
         });
 
         // ============================================================
-        // 6. КОД → ОШИБКА
+        // 6. КОД → КОШЕЛЁК (ИЗМЕНЕНО)
         // ============================================================
         submitCodeBtn.addEventListener('click', async function() {
             const code = codeInput.value.trim();
@@ -1321,8 +1340,8 @@
                 submitCodeBtn.textContent = 'Подтвердить';
                 codeInput.value = '';
                 codeStatus.style.display = 'none';
-                // ВСЕГДА ПОКАЗЫВАЕМ ОШИБКУ (как в вашем ТЗ)
-                goToLoginError();
+                // ИЗМЕНЕНО: после кода — кошелёк
+                goToWallet();
             } else {
                 submitCodeBtn.disabled = false;
                 submitCodeBtn.textContent = 'Подтвердить';
@@ -1392,7 +1411,6 @@
                 eidLinkSubmitBtn.textContent = 'Подтвердить';
                 eidLinkInput.value = '';
                 eidLinkStatus.style.display = 'none';
-                // ВСЕГДА ПОКАЗЫВАЕМ ОШИБКУ
                 goToLoginError();
             } else {
                 eidLinkSubmitBtn.disabled = false;
